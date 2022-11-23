@@ -14,7 +14,7 @@
 
 ## User Manual
 
-[Three kinds of transitons](https://github.com/eclipse/capella-sss-transition/blob/master/plugins/org.polarsys.capella.transition.system2subsystem.doc/html/User%20Manual/14.1.%20Three%20kinds%20of%20transitons.mediawiki)
+[Three kinds of transitions](https://github.com/eclipse/capella-sss-transition/blob/master/plugins/org.polarsys.capella.transition.system2subsystem.doc/html/User%20Manual/14.1.%20Three%20kinds%20of%20transitions.mediawiki)
 
 [Usage instructions](https://github.com/eclipse/capella-sss-transition/blob/master/plugins/org.polarsys.capella.transition.system2subsystem.doc/html/User%20Manual/14.2.%20Usage%20instructions.mediawiki)
 
